@@ -11,7 +11,7 @@ MyCar is an Android OS mobile based software application that allows a customer 
 The software is for usage with consumers who either don't own a vehicle and need transportation, or for consumers who already own a vehicle but want to drive something different for the purpose of testing (in the event of new car shopping), pleasure, or business. The primary reason for the app versus existing car rental apps is that the user gets to choose what they want instead of having a limited selection or no selection to pick from.
 Three different user types can access the software:
 
-* Consumer (Client, User)
+* Client (consumer)
 * Dealership
 * App Admin
 
@@ -21,7 +21,7 @@ Three different user types can access the software:
 
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150_project_components_01.jpg)
 
-### **Consumer (Client, User)**
+### **Client**
 
 The client interfaces with the server, which in turn hosts the database holding the data that the client interacts with. Personal details such as name, email, address, and password are stored using encrypted techniques. The client also searches for vehicles using a local database, and features are able to be filtered and isolated to finalize a choice for an order.
 
@@ -74,7 +74,6 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 
 ### **Shared UI Elements**
 ***
-
 **Login Screen** --- _ID_: Login
 > * Function: Allows the user to login to the app. 
 > * Dependencies: None
@@ -85,7 +84,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 
 ### **Client UI Elements**
 ***
-**Dashboard** --- _ID_: C-Dashboard
+**Client Dashboard** --- _ID_: C-Dashboard
 > * Function: A landing page after login. Hosts a number of features the client can use to do various tasks. 
 > * Dependencies: Login
 
@@ -121,8 +120,31 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Function: Logs the user out of the app. 
 >> * Dependencies: C-Dashboard
 
+### **Dealership UI Elements**
+***
+**Dealership Dashboard** --- _ID_: D-Dashboard 
+> * Function: A landing page after login. Hosts a number of features the dealership can use to do various tasks. 
+> * Dependencies: 
 
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies:
 
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies:
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies:
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies:
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies:
 
 
 **** --- _ID_: 
