@@ -85,41 +85,41 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 
 ### **Client UI Elements**
 ***
-**Dashboard** --- _ID_: Dashboard
+**Dashboard** --- _ID_: C-Dashboard
 > * Function: A landing page after login. Hosts a number of features the client can use to do various tasks. 
 > * Dependencies: Login
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies: 
+**Search Vehicles** --- _ID_: Search
+>> * Function: Searches for a vehicle based on a number of filters customized by the user. 
+>> * Dependencies: C-Dashboard
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies: 
+**Select Vehicle** --- _ID_: Select
+>>> * Function: Allows the user to select a from a list of vehicles based on their search criteria on the Search page. 
+>>> * Dependencies: Search
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies: 
+**Shopping Cart** --- _ID_: Cart
+>>>> * Function: Displays the vehicle currently selected by the user prior to submitting the reservation. 
+>>>> * Dependencies: C-Dashboard, Select
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies: 
+**Order Confirmation** --- _ID_: Confirm
+>>>>> * Function: Provides a confirmation of the reservation in the Shopping Cart. 
+>>>>> * Dependencies: Cart
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies: 
+**Current Reservations** --- _ID_: Reservations
+>> * Function: Displays the user's current orders with name of the vehicle, features, and how long the reservation will last. 
+>> * Dependencies: C-Dashboard
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies: 
+**Calendar View** --- _ID_: Calendar
+>>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
+>>> * Dependencies: Reservations
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies: 
+**Update Account Info** --- _ID_: Update
+>> * Function: Allows the user modify their account details (name, email, password, etc.) 
+>> * Dependencies: C-Dashboard
 
-**Update Account Info** --- _ID_: Share3
-> * Function: Allows the user modify their account details (name, email, password, etc.) 
-> * Dependencies: None
+**Client Logout** --- _ID_: C-Logout
+>> * Function: Logs the user out of the app. 
+>> * Dependencies: C-Dashboard
 
 
 
