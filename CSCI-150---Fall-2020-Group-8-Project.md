@@ -73,9 +73,61 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 * User Accounts
 
 ### **Shared UI Elements**
+***
 
-_ID_: Share1
-**Login Screen**
+**Login Screen** --- _ID_: Login
+> * Function: Allows the user to login to the app. 
+> * Dependencies: None
+
+**Registration Screen** --- _ID_: Register
+> * Function: Allows the user to register an account to use the app. 
+> * Dependencies: Login
+
+### **Client UI Elements**
+***
+**Dashboard** --- _ID_: Dashboard
+> * Function: A landing page after login. Hosts a number of features the client can use to do various tasks. 
+> * Dependencies: Login
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies: 
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies: 
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies: 
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies: 
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies: 
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies: 
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies: 
+
+**Update Account Info** --- _ID_: Share3
+> * Function: Allows the user modify their account details (name, email, password, etc.) 
+> * Dependencies: None
+
+
+
+
+
+**** --- _ID_: 
+> * Function: . 
+> * Dependencies: 
 
 ## Diagrams
 
