@@ -1,6 +1,6 @@
 # MyCar
 
-## **Introduction
+## Introduction
 
 ### **Purpose**
 
@@ -15,7 +15,7 @@ Three different user types can access the software:
 * Dealership
 * App Admin
 
-## **Description**
+## Description
 
 **Application Components**
 
