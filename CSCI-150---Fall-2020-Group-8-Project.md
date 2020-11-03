@@ -79,8 +79,8 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 > * Dependencies: None
 
 **Registration Screen** --- _ID_: Register
-> * Function: Allows the user to register an account to use the app. 
-> * Dependencies: Login
+>> * Function: Allows the user to register an account to use the app. 
+>> * Dependencies: Login
 
 ### **Client UI Elements**
 ***
