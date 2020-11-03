@@ -72,6 +72,11 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 * Login
 * User Accounts
 
+### **Shared UI Elements**
+
+_ID_: Share1
+**Login Screen**
+
 ## Diagrams
 
 ### **Use Case**
