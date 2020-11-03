@@ -1,18 +1,26 @@
 ### MyCar
 
-**Purpose**
+# **Purpose**
 
 MyCar is a mobile based software application that allows a customer to securely log in and rent a vehicle directly from a dealership based on their personal preferences for the purpose of entertainment and/or transportation.
 
-**Scope**
+# **Scope**
 
 The software is for usage with consumers who either don't own a vehicle and need transportation, or for consumers who already own a vehicle but want to drive something different for the purpose of testing (in the event of new car shopping), pleasure, or business. The primary reason for the app versus existing car rental apps is that the user gets to choose what they want instead of having a limited selection or no selection to pick from.
 Three different user types can access the software:
 
-* Consumers
-* Dealerships
+* Consumer (Client, User)
+* Dealership
 * App Admin
 
 **Application Components**
 
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150project_components.jpg)
+
+# **Consumer (Client, User)**
+
+The client interfaces with the server, which in turn hosts the database holding the data that the client interacts with. Personal details such as name, email, address, and password are stored using encrypted techniques. The client also searches for vehicles using a local database, and features are able to be filtered and isolated to finalize a choice for an order.
+
+# **Dealership**
+
+The Dealership has its own type of login separate from the client, personal details of the business can be stored using encrypted methods. Individual vehicles from the dealership's inventory to be rented by the client are stored in a local database.
