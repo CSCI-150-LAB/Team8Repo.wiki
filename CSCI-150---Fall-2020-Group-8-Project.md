@@ -12,3 +12,7 @@ Three different user types can access the software:
 * Consumers
 * Dealerships
 * App Admin
+
+**Application Components**
+
+
