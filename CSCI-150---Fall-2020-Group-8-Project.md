@@ -61,15 +61,15 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 
 ### **Dealership UI Requirements**
 
-Login
-Registration
-Dashboard
-Settings
-Inventory
+* Login
+* Registration
+* Dashboard
+* Settings
+* Inventory
 
 ### **Administrator UI Requirements**
 
-Login
-User Accounts
+* Login
+* User Accounts
 
 
