@@ -15,7 +15,7 @@ Three different user types can access the software:
 
 **Application Components**
 
-![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150project_components.jpg)
+![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150_project_components_01.jpg)
 
 # **Consumer (Client, User)**
 
