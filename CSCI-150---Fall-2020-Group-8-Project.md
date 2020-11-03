@@ -112,7 +112,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
 >>> * Dependencies: Reservations
 
-**Update Account Info** --- _ID_: Update
+**Update Account Info** --- _ID_: C-Update
 >> * Function: Allows the user modify their account details (name, email, password, etc.) 
 >> * Dependencies: C-Dashboard
 
@@ -123,33 +123,46 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 ### **Dealership UI Elements**
 ***
 **Dealership Dashboard** --- _ID_: D-Dashboard 
-> * Function: A landing page after login. Hosts a number of features the dealership can use to do various tasks. 
-> * Dependencies: 
+> * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
+> * Dependencies: Login
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies:
+**View Inventory** --- _ID_: Inventory
+>> * Function: A page that displays the entire inventory available to be reserved by the client. The user can add or delete vehicles here. 
+>> * Dependencies: D-Dashboard
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies:
+**Add Vehicle** --- _ID_: Add
+>>> * Function: A page that allows the user to add a vehicle and specify features to the local database. 
+>>> * Dependencies: Inventory
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies:
+**Delete Vehicle** --- _ID_: Delete
+>>> * Function: A page that allows the user to delete a vehicle from the local database. 
+>>> * Dependencies: Inventory
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies:
+**Update Account Info** --- _ID_: D-Update
+>> * Function: Allows the user modify their account details (name, email, password, etc.) 
+>> * Dependencies: D-Dashboard
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies:
+**Client Logout** --- _ID_: D-Logout
+>> * Function: Logs the user out of the app. 
+>> * Dependencies: D-Dashboard
 
+### **Administrator UI Elements**
+***
+**Administrator Dashboard** --- _ID_: A-Dashboard 
+> * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
+> * Dependencies: Login
 
-**** --- _ID_: 
-> * Function: . 
-> * Dependencies: 
+**View Accounts** --- _ID_: Accounts
+>> * Function: Displays a list of user accounts currently registered on the app. 
+>> * Dependencies: A-Dashboard
+
+**Delete Account** --- _ID_: UserDelete
+>>> * Function: Lets the admin delete a user account from the app. 
+>>> * Dependencies: Accounts
+
+**Administrator Logout** --- _ID_: A-Logout
+>> * Function: Logs the user out of the app. 
+>> * Dependencies: A-Dashboard
 
 ## Diagrams
 
