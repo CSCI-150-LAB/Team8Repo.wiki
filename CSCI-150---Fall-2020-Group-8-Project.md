@@ -2,7 +2,7 @@
 
 ## **Purpose**
 
-MyCar is a mobile based software application that allows a customer to securely log in and rent a vehicle directly from a dealership based on their personal preferences for the purpose of entertainment and/or transportation.
+MyCar is an Android OS mobile based software application that allows a customer to securely log in and rent a vehicle directly from a dealership based on their personal preferences for the purpose of entertainment and/or transportation.
 
 ## **Scope**
 
@@ -24,3 +24,15 @@ The client interfaces with the server, which in turn hosts the database holding 
 ## **Dealership**
 
 The Dealership has its own type of login separate from the client, personal details of the business can be stored using encrypted methods. Individual vehicles from the dealership's inventory to be rented by the client are stored in a local database.
+
+## **App Admin**
+
+The administrator has its own type of login separate from the client or the dealership types, and is strictly for maintaining the list of users (both client and dealership) with the capability of account deletion.
+
+## **Server**
+
+The server is driven by Google, and all authentication read/write traffic utilizes it through the means of their Firebase platform.
+
+## **Database**
+
+This project uses Google's Firebase database, which is a platform designed for mobile applications such as MyCar using an Android OS and is classified as a BaaS (Backend-as-a-Service).
