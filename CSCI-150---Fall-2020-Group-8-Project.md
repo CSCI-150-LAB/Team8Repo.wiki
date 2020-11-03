@@ -33,16 +33,43 @@ The Dealership has its own type of login separate from the client, personal deta
 
 The administrator has its own type of login separate from the client or the dealership types, and is strictly for maintaining the list of users (both client and dealership) with the capability of account deletion.
 
-## **Server**
+### **Server**
 
 The server is driven by Google, and all authentication read/write traffic utilizes it through the means of their Firebase platform.
 
-## **Remote Database**
+### **Remote Database**
 
 This project uses Google's Firebase database, which is a platform designed for mobile applications such as MyCar using an Android OS and is classified as a BaaS (Backend-as-a-Service).
 
 ### **Local Database**
 
 MyCar utilizes a local database for reading and writing data for the vehicle information. The local database stores data in the form of strings and integers, and is accessed by both the client and dealership login types.
+
+## Requirements
+
+### **Client UI Requirements**
+
+* Login
+* Registration
+* Dashboard
+* Settings
+* Search
+* Select
+* Shopping Cart
+* Orders
+* Calendar
+
+### **Dealership UI Requirements**
+
+Login
+Registration
+Dashboard
+Settings
+Inventory
+
+### **Administrator UI Requirements**
+
+Login
+User Accounts
 
 
