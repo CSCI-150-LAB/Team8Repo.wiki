@@ -47,7 +47,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 
 ## Requirements
 
-### **Client UI Requirements**
+### **Client UI Requirements Overview**
 
 * Login
 * Registration
@@ -59,7 +59,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 * Orders
 * Calendar
 
-### **Dealership UI Requirements**
+### **Dealership UI Requirements Overview**
 
 * Login
 * Registration
@@ -67,7 +67,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 * Settings
 * Inventory
 
-### **Administrator UI Requirements**
+### **Administrator UI Requirements Overview**
 
 * Login
 * User Accounts
