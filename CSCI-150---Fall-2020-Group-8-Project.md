@@ -252,6 +252,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> *DESC: Allow dealer to cancel the reservation of customers. Customer can allow cancel their own reservations. Dealer can access this page from search and reservation, while customer can access through the calendar.
 >> *RAT: Allow dealer and customer to cancel reservation.
 >> *DEP: FR9, FR14, FR15
+
 ## 3.3 Non-Functional Requirements 
 **3.3.1 NFR1**
 >> *ID: Performance  
