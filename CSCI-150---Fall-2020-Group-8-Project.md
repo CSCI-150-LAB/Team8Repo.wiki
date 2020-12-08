@@ -20,11 +20,11 @@ This document will go over the MyCar and its functions. In the second section, t
 
 ## 2 Description
 
-**2.1 Application Components**
+### **2.1 Application Components**
 
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150_project_components_01.jpg)
 
-**2.1.1 Client, Dealership, Admin**
+### **2.1.1 Client, Dealership, and Admin**
 
 The client, dealership, and admin are the users that interact with the server. Interacting with the server will be how the user get most of the information and data. 
 
@@ -290,7 +290,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * ID: Ability to Adapt to Different Screen Sizes on Android 
 >> * DESC: When the Android Application is displayed on Android, it should be able to adapt to any Android’s different screen sizes. 
 
-## 3.4 Security Requirements 
+### **3.4 Security Requirements**
 ** On the mobile app for login information, the user/dealer/admin will have 3 attempts to login into their accounts. If they are unsuccessful, then they will be locked out of their accounts for the purpose of protecting their accounts from hackers. 
 
 ## 4 Prioritization 
