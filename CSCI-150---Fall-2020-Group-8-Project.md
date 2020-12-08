@@ -307,8 +307,8 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 ### **5.2 Class Diagram**
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150%20Class%20Diagram.png)
 
-## **5.3 Sequence Diagrams**
-![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150_Sequence_Dagram_02.png)
+### **5.3 Sequence Diagrams**
+![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150_Sequence_Diagram_02.png)
 
 ### **5.4 Wireframes**
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/MyCarApp%20Home%20Wireframe.png)
