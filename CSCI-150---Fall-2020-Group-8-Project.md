@@ -16,6 +16,7 @@ Three different user types can access the software:
 * App Admin
 
 ### **1.3 Overview**
+
 This document will go over the MyCar and its functions. In the second section, the document will go over the functionality of the application. It will tell of the design that the application will take and how it works. The third section, will further explains the functions of the application and list the non-functional requirements. 
 
 ## 2 Description
@@ -82,7 +83,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 * User Accounts
 
 ### **3.1.4 Shared UI Elements**
-***
+
 **Login Screen** --- _ID_: Login
 > * Function: Allows the user to login to the app. 
 > * Dependencies: None
@@ -92,7 +93,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Dependencies: Login
 
 ### **3.1.5 Client UI Elements**
-***
+
 **Client Dashboard** --- _ID_: C-Dashboard
 > * Function: A landing page after login. Hosts a number of features the client can use to do various tasks. 
 > * Dependencies: Login
@@ -130,7 +131,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Dependencies: C-Dashboard
 
 ### **3.1.6 Dealership UI Elements**
-***
+
 **Dealership Dashboard** --- _ID_: D-Dashboard 
 > * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
 > * Dependencies: Login
@@ -156,7 +157,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Dependencies: D-Dashboard
 
 ### **3.1.7 Administrator UI Elements**
-***
+
 **Administrator Dashboard** --- _ID_: A-Dashboard 
 > * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
 > * Dependencies: Login
@@ -174,7 +175,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Dependencies: A-Dashboard
 
 ### **3.2 Functional Requirements**
-***
+
 **3.2.0 FR0**
 >> * ID: FR0 – Home
 >> * DESC: The home page for the application. Allow user to go to login page. User can go to customer, dealer or admin login page.
