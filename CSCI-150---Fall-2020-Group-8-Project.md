@@ -281,7 +281,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 ## 3.3 Non-Functional Requirements 
 **3.3.1 NFR1**
 >> * ID: Performance  
->> * DESC: When the Android application starts on the emulator, it shouldn’t take less than 3 seconds to load the home screen for users to access. 
+>> * DESC: When the Android application starts on the emulator, it shouldn’t take less than 5 seconds to load the home screen for users to access. 
 
 **3.3.2 NFR 2**
 >> * ID: User Login Error
