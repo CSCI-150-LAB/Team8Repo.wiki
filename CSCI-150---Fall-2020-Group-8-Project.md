@@ -295,7 +295,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
  On the mobile app for login information, the user/dealer/admin will have 3 attempts to login into their accounts. If they are unsuccessful, then they will be locked out of their accounts for the purpose of protecting their accounts from hackers. 
 
 ## 4 Prioritization 
-![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/CSCI%20150%20Gnatt%20Chart.png)
+![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/ProjectGnatt.png)
 
 
 ## 5 Diagrams
