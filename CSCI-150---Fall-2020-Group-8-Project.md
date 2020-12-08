@@ -283,16 +283,9 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * ID: Performance  
 >> * DESC: When the Android application starts on the emulator, it shouldn’t take less than 5 seconds to load the home screen for users to access. 
 
-**3.3.2 NFR 2**
->> * ID: User Login Error
->> * DESC: If the user type in wrong login information 3 times, account is locked. 
-
-**3.3.3 NFR 3**
+**3.3.2 NFR 3**
 >> * ID: Ability to Adapt to Different Screen Sizes on Android 
 >> * DESC: When the Android Application is displayed on Android, it should be able to adapt to any Android’s different screen sizes. 
-
-### **3.4 Security Requirements**
- On the mobile app for login information, the user/dealer/admin will have 3 attempts to login into their accounts. If they are unsuccessful, then they will be locked out of their accounts for the purpose of protecting their accounts from hackers. 
 
 ## 4 Prioritization 
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/ProjectGnatt.png)
