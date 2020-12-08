@@ -169,7 +169,11 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 ### **Use Case**
 
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150_project_usecase_01.png)
+
+### **Class Diagram**
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150%20Class%20Diagram.png)
+
+### **Wireframes**
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/MyCarApp%20Home%20Wireframe.png)
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/MyCar%20App%20User%20Login%20Wireframe.png)
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/MyCar%20App%20User%20Register%20Wireframe.png)
