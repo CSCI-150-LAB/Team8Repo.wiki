@@ -291,7 +291,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * DESC: When the Android Application is displayed on Android, it should be able to adapt to any Android’s different screen sizes. 
 
 ### **3.4 Security Requirements**
-** On the mobile app for login information, the user/dealer/admin will have 3 attempts to login into their accounts. If they are unsuccessful, then they will be locked out of their accounts for the purpose of protecting their accounts from hackers. 
+ On the mobile app for login information, the user/dealer/admin will have 3 attempts to login into their accounts. If they are unsuccessful, then they will be locked out of their accounts for the purpose of protecting their accounts from hackers. 
 
 ## 4 Prioritization 
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/CSCI%20150%20Gnatt%20Chart.png)
