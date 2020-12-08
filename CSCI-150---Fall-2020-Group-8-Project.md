@@ -1,12 +1,12 @@
 # MyCar
 
-## Introduction
+## 1. Introduction
 
-### **Purpose**
+### **1.1 Purpose**
 
 MyCar is an Android OS mobile based software application that allows a customer to securely log in and rent a vehicle directly from a dealership based on their personal preferences for the purpose of entertainment and/or transportation.
 
-### **Scope**
+### **1.2 Scope**
 
 The software is for usage with consumers who either don't own a vehicle and need transportation, or for consumers who already own a vehicle but want to drive something different for the purpose of testing (in the event of new car shopping), pleasure, or business. The primary reason for the app versus existing car rental apps is that the user gets to choose what they want instead of having a limited selection or no selection to pick from.
 Three different user types can access the software:
@@ -15,39 +15,48 @@ Three different user types can access the software:
 * Dealership
 * App Admin
 
-## Description
+### **1.3 Overview**
+This document will go over the MyCar and its functions. In the second section, the document will go over the functionality of the application. It will tell of the design that the application will take and how it works. The third section, will further explains the functions of the application and list the non-functional requirements. 
 
-**Application Components**
+## 2 Description
+
+**2.1 Application Components**
 
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150_project_components_01.jpg)
 
-### **Client**
+**2.1.1 Client, Dealership, Admin**
+
+The client, dealership, and admin are the users that interact with the server. Interacting with the server will be how the user get most of the information and data. 
+
+### **2.1.2 Client**
 
 The client interfaces with the server, which in turn hosts the database holding the data that the client interacts with. Personal details such as name, email, address, and password are stored using encrypted techniques. The client also searches for vehicles using a local database, and features are able to be filtered and isolated to finalize a choice for an order.
 
-### **Dealership**
+### **2.1.3 Dealership**
 
 The Dealership has its own type of login separate from the client, personal details of the business can be stored using encrypted methods. Individual vehicles from the dealership's inventory to be rented by the client are stored in a local database.
 
-### **App Admin**
+### **2.1.4 App Admin**
 
 The administrator has its own type of login separate from the client or the dealership types, and is strictly for maintaining the list of users (both client and dealership) with the capability of account deletion.
 
-### **Server**
+### **2.1.5 Server**
 
 The server is driven by Google, and all authentication read/write traffic utilizes it through the means of their Firebase platform.
 
-### **Remote Database**
+### **2.1.6 Remote Database**
 
 This project uses Google's Firebase database, which is a platform designed for mobile applications such as MyCar using an Android OS and is classified as a BaaS (Backend-as-a-Service).
 
-### **Local Database**
+### **2.1.7 Local Database**
 
 MyCar utilizes a local database for reading and writing data for the vehicle information. The local database stores data in the form of strings and integers, and is accessed by both the client and dealership login types.
 
-## Requirements
+## 3 Requirements
 
-### **Client UI Requirements Overview**
+### 3.1 External Interface Requirements
+
+### **3.1.1 Client UI Requirements Overview**
 
 * Login
 * Registration
@@ -59,7 +68,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 * Orders
 * Calendar
 
-### **Dealership UI Requirements Overview**
+### **3.1.2 Dealership UI Requirements Overview**
 
 * Login
 * Registration
@@ -67,12 +76,12 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 * Settings
 * Inventory
 
-### **Administrator UI Requirements Overview**
+### **3.1.3 Administrator UI Requirements Overview**
 
 * Login
 * User Accounts
 
-### **Shared UI Elements**
+### **3.1.4 Shared UI Elements**
 ***
 **Login Screen** --- _ID_: Login
 > * Function: Allows the user to login to the app. 
@@ -82,7 +91,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Function: Allows the user to register an account to use the app. 
 >> * Dependencies: Login
 
-### **Client UI Elements**
+### **3.1.5 Client UI Elements**
 ***
 **Client Dashboard** --- _ID_: C-Dashboard
 > * Function: A landing page after login. Hosts a number of features the client can use to do various tasks. 
@@ -120,7 +129,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Function: Logs the user out of the app. 
 >> * Dependencies: C-Dashboard
 
-### **Dealership UI Elements**
+### **3.1.6 Dealership UI Elements**
 ***
 **Dealership Dashboard** --- _ID_: D-Dashboard 
 > * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
@@ -146,7 +155,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Function: Logs the user out of the app. 
 >> * Dependencies: D-Dashboard
 
-### **Administrator UI Elements**
+### **3.1.7 Administrator UI Elements**
 ***
 **Administrator Dashboard** --- _ID_: A-Dashboard 
 > * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
@@ -164,7 +173,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Function: Logs the user out of the app. 
 >> * Dependencies: A-Dashboard
 
-### **Functional Requirements**
+### **3.2 Functional Requirements**
 ***
 **3.2.0 FR0**
 >> * ID: FR0 – Home
@@ -281,23 +290,23 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * ID: Ability to Adapt to Different Screen Sizes on Android 
 >> * DESC: When the Android Application is displayed on Android, it should be able to adapt to any Android’s different screen sizes. 
 
-## Security Requirements 
+## 3.4 Security Requirements 
 ** On the mobile app for login information, the user/dealer/admin will have 3 attempts to login into their accounts. If they are unsuccessful, then they will be locked out of their accounts for the purpose of protecting their accounts from hackers. 
 
-## Prioritization 
+## 4 Prioritization 
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/CSCI%20150%20Gnatt%20Chart.png)
 
 
-## Diagrams
+## 5 Diagrams
 
-### **Use Case**
+### **5.1 Use Case**
 
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150_project_usecase02.png)
 
-### **Class Diagram**
+### **5.2 Class Diagram**
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150%20Class%20Diagram.png)
 
-### **Wireframes**
+### **5.3 Wireframes**
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/MyCarApp%20Home%20Wireframe.png)
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/MyCar%20App%20User%20Login%20Wireframe.png)
 ![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/MyCar%20App%20User%20Register%20Wireframe.png)
