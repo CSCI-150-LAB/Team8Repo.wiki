@@ -291,7 +291,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * ID: Ability to Adapt to Different Screen Sizes on Android 
 >> * DESC: When the Android Application is displayed on Android, it should be able to adapt to any Android’s different screen sizes. 
 
-## 3.3 Security Requirements 
+## 3.4 Security Requirements 
 
 If the user logins 3 times, the user will be locked out of the account automatically for the sake of protecting account from hackers. 
 
